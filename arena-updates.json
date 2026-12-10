@@ -2,11 +2,11 @@
   "messages": [
   {
       "en": "👋 Hello, {name} what will you play today?",
-      "hi": "👋 {name}, आज कौन-सा खेल खेलेंगे?"
+      "hi": "👋 {name}, आज कौन-सा खेल खेलेंगे?",
     }, 
      {
-      "en": "Gotix 18 will update soon"
-      "hi": "गोटिक्स 18 जल्द ही अपडेट होगा"
+      "en": "Gotix 18 will update soon",
+      "hi": "गोटिक्स 18 जल्द ही अपडेट होगा",
     }
   ]
 }
